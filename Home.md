@@ -1,3 +1,10 @@
+For looking at later
+
+https://developers.kakao.com/docs/js/kakaonavi-api
+
+
+Lo
+
 {{Article|
 type=news |
 picture= |
